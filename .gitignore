@@ -1,0 +1,30 @@
+# 数据集（2500+ 张图片，体积过大，请自行下载）
+dataset-resized/
+
+# 模型权重文件（体积过大，不上传）
+*.pth
+
+# 训练日志和历史记录
+*.npy
+*.json
+*.csv
+*_training_results/
+*_training_results/
+earlystopping_*/
+
+# 保留 results 目录的 png 文件
+!results/*.png
+!results/**/*.png
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
+
+# 系统文件
+.DS_Store
+Thumbs.db
